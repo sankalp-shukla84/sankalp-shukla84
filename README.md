@@ -1,16 +1,31 @@
-## Hi there 👋
+# Hi, I'm Sankalp Shukla 👋
 
-<!--
-**sankalp-shukla84/sankalp-shukla84** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Software Developer | AI, Automation & Full-Stack Development**
 
-Here are some ideas to get you started:
+I build practical software that combines intelligent automation, modern web technologies, and user-focused experiences.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured Project
+
+### Maya V1
+
+Maya V1 is an AI-powered desktop assistant featuring:
+
+- Voice interaction
+- Computer vision and camera integration
+- Long-term memory
+- AI automation and web assistance
+- Desktop system control
+- Python, React, FastAPI, and Electron
+
+[Explore Maya V1](https://github.com/sankalp-shukla84/Maya_V1)
+
+## Currently Exploring
+
+- Artificial intelligence
+- Automation systems
+- Full-stack application development
+- Desktop and cross-platform software
+
+## Location
+
+Nagpur, India
